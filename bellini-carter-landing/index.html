@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bellini & Carter | Bloqueio Judicial (Sisbajud) — Atendimento</title>
+  <meta name="description" content="Orientação jurídica para bloqueio judicial de contas via Sisbajud/BacenJud. Atendimento rápido, análise inicial e plano de ação." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Títulos com serif (institucional) + texto com sans (moderno) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Watermark simbólico (opacidade baixa) -->
+  <div class="bg-symbol" aria-hidden="true">
+    <!-- Escala da Justiça (ícone vetorial simples, original) -->
+    <svg viewBox="0 0 240 240" role="img" aria-label="">
+    </svg>
+  </div>
+
+  <header class="header">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <span class="pill">Projeto demonstrativo para portfólio (HTML, CSS, JS). Contato simulado.</span>
+        <a class="topbar__link" href="#consulta">Solicitar avaliação</a>
+      </div>
+    </div>
+
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="Bellini & Carter">
+        <span class="brand__mark" aria-hidden="true">BC</span>
+        <span class="brand__name">Bellini & Carter</span>
+        <span class="brand__sub">Law Group</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#entenda" class="nav__link">Entenda</a>
+        <a href="#como" class="nav__link">Como atuamos</a>
+        <a href="#casos" class="nav__link">Casos</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+      </nav>
+
+      <button class="btn btn--primary" type="button" data-demo>
+  Falar agora
+</button>
+      
+
+      <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span class="menu-btn__bar"></span>
+        <span class="menu-btn__bar"></span>
+        <span class="menu-btn__bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" hidden>
+      <a href="#entenda" class="mobile-nav__link">Entenda</a>
+      <a href="#como" class="mobile-nav__link">Como atuamos</a>
+      <a href="#casos" class="mobile-nav__link">Casos</a>
+      <a href="#faq" class="mobile-nav__link">FAQ</a>
+      <a href="#consulta" class="mobile-nav__link mobile-nav__link--cta">Falar agora</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="kicker">Direito Bancário • Medidas urgentes • Sisbajud/BacenJud</p>
+
+          <h1>Conta bloqueada?<br>Você precisa agir com estratégia — e rápido.</h1>
+
+          <p class="lead">
+            Análise inicial objetiva do seu caso, orientação sobre próximos passos e preparo de documentação para reduzir impacto no dia a dia.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#consulta">Solicitar avaliação</a>
+            <a class="btn btn--ghost" href="#entenda">Entender em 60s</a>
+          </div>
+
+          <div class="trust">
+            <div class="trust__item">
+              <span class="trust__num">+120</span>
+              <span class="trust__label">análises orientadas</span>
+            </div>
+            <div class="trust__item">
+              <span class="trust__num">24h</span>
+              <span class="trust__label">janela crítica (média)</span>
+            </div>
+            <div class="trust__item">
+              <span class="trust__num">100%</span>
+              <span class="trust__label">atendimento humano</span>
+            </div>
+          </div>
+
+          <p class="note">*Números ilustrativos (projeto demo). Cada caso é único.</p>
+        </div>
+
+        <aside class="hero__panel" aria-label="Resumo do atendimento">
+          <div class="panel">
+            <div class="panel__head">
+              <span class="panel__badge">Checklist de urgência</span>
+              <span class="panel__status">Prioridade alta</span>
+            </div>
+
+            <ul class="panel__list">
+              <li><span class="dot"></span> Identificar origem do bloqueio</li>
+              <li><span class="dot"></span> Mapear valores atingidos</li>
+              <li><span class="dot"></span> Definir tese/estratégia</li>
+              <li><span class="dot"></span> Organizar prova documental</li>
+            </ul>
+
+            <div class="panel__cta">
+              <p><strong>Quer um plano de ação?</strong><br>Envie os dados básicos e receba o próximo passo.</p>
+              <a class="btn btn--soft" href="#consulta">Começar agora</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ENTENDA (60s) -->
+    <section id="entenda" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Entenda o bloqueio judicial em 60 segundos</h2>
+          <p class="sub">Sem juridiquês: o que é, por que acontece e o que fazer primeiro.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card reveal">
+            <h3>O que é Sisbajud?</h3>
+            <p>
+              É um sistema que permite ordens judiciais para bloqueio/consulta de valores em instituições financeiras.
+              Na prática: sua conta pode ficar indisponível por ordem do juízo.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <h3>O que fazer agora?</h3>
+            <p>
+              Não é sobre “milagre”. É sobre <strong>diagnóstico + documentos + estratégia</strong>.
+              O primeiro passo é entender a origem, o alcance e a urgência do caso.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <h3>O que piora o cenário</h3>
+            <p>
+              Esperar dias sem registrar evidências, misturar informações ou agir sem alinhamento.
+              Cada decisão muda o caminho do processo.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <h3>O que melhora o cenário</h3>
+            <p>
+              Organização: extratos, contracheques, comprovantes, contratos e contexto.
+              Tudo isso acelera a avaliação e reduz retrabalho.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO ATUAMOS -->
+    <section id="como" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Como atuamos</h2>
+          <p class="sub">Processo claro, sem promessas vazias.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <div>
+              <h3>Triagem e diagnóstico</h3>
+              <p>Você envia informações básicas. Nós identificamos o cenário e o melhor caminho.</p>
+            </div>
+          </li>
+
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <div>
+              <h3>Plano de ação</h3>
+              <p>Organizamos documentação, definimos estratégia e orientamos próximos passos.</p>
+            </div>
+          </li>
+
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <div>
+              <h3>Acompanhamento</h3>
+              <p>Atualizações objetivas, prazos claros e ajustes conforme o andamento do caso.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="callout reveal">
+          <p><strong>Importante:</strong> este é um projeto de portfólio. O objetivo é demonstrar layout, UX e front-end.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASOS (DEMO) -->
+    <section id="casos" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Casos (exemplos ilustrativos)</h2>
+          <p class="sub">Modelos de situações comuns — apenas para demonstrar a estrutura.</p>
+        </div>
+
+        <div class="cases">
+          <article class="case reveal">
+            <h3>“Minha conta bloqueou e eu tenho folha de pagamento.”</h3>
+            <p>Objetivo: reduzir impacto imediato e organizar provas de renda/fluxo.</p>
+          </article>
+
+          <article class="case reveal">
+            <h3>“Bloqueio atingiu valor que não é meu.”</h3>
+            <p>Objetivo: mapear titularidade, origem e documentação do vínculo do valor.</p>
+          </article>
+
+          <article class="case reveal">
+            <h3>“Atingiu empresa e travou operação.”</h3>
+            <p>Objetivo: estruturar informação contábil básica e contexto operacional.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONSULTA -->
+    <section id="consulta" class="section section--alt">
+      <div class="container consult">
+        <div>
+          <h2>Solicite uma avaliação inicial</h2>
+          <p class="sub">
+            Preencha os dados e gere uma mensagem pronta. (Demo: abre WhatsApp com texto pré-formatado.)
+          </p>
+
+          <ul class="check">
+            <li><span class="tick">✓</span> Resposta objetiva</li>
+            <li><span class="tick">✓</span> Checklist de documentos</li>
+            <li><span class="tick">✓</span> Próximo passo claro</li>
+          </ul>
+        </div>
+
+        <form class="form" id="leadForm">
+          <label class="form__label">
+            Nome
+            <input class="form__input" name="name" type="text" placeholder="Seu nome" required />
+          </label>
+
+          <label class="form__label">
+            Cidade/UF
+            <input class="form__input" name="city" type="text" placeholder="Ex: Cacoal/RO" required />
+          </label>
+
+          <label class="form__label">
+            Situação (resumo)
+            <textarea class="form__textarea" name="message" rows="4" placeholder="Ex: conta bloqueada, valor X, preciso pagar contas, etc." required></textarea>
+          </label>
+
+          <button class="btn btn--primary btn--full" type="submit">Gerar mensagem para WhatsApp</button>
+          <p class="hint">Modo demo: você pode trocar o número no JS depois (ou manter simulado).</p>
+
+          <p class="error" id="formError" hidden>Preencha todos os campos corretamente.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Perguntas frequentes</h2>
+          <p class="sub">Respostas diretas para dúvidas comuns.</p>
+        </div>
+
+        <div class="faq" id="faqList">
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">
+              Isso é garantia de desbloqueio?
+              <span class="faq__icon">+</span>
+            </button>
+            <div class="faq__a" hidden>
+              Não. O objetivo aqui é demonstrar estrutura e UX. Na vida real, cada caso depende do processo e provas.
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">
+              O que eu devo separar de documentos?
+              <span class="faq__icon">+</span>
+            </button>
+            <div class="faq__a" hidden>
+              Extratos, comprovantes de renda, contratos e qualquer evidência do contexto do valor bloqueado.
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">
+              Em quanto tempo vocês respondem?
+              <span class="faq__icon">+</span>
+            </button>
+            <div class="faq__a" hidden>
+              Neste projeto, é modo demonstrativo. Em serviço real, define-se SLA conforme urgência e agenda.
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-box reveal">
+          <p><strong>Pronto para gerar a mensagem?</strong> Vá para a seção de avaliação.</p>
+          <a class="btn btn--soft" href="#consulta">Ir para avaliação</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark brand__mark--mini" aria-hidden="true">BC</span>
+        <div>
+          <p class="footer__name">Bellini & Carter Law Group</p>
+          <p class="footer__small">Projeto demonstrativo para portfólio — layout e front-end.</p>
+        </div>
+      </div>
+      <p class="footer__small">© <span id="year"></span> — Página demo.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" id="waFloat" href="#consulta" aria-label="Ir para avaliação">Avaliação</a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
